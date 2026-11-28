@@ -8,7 +8,7 @@ Work from the hardest facts to the most derived section: **education, experience
 
 ## Pass 1: the expansion draft
 
-A drafting agent writes `resume.md` with no regard for length. For each role it puts in every fact from `interviews/<role>.md` **Facts** that the target's **Scorecard** rewards, in full sentences, with the scope, the decision, the alternative rejected and the result all present. It orders bullets by what the target weights most (`docs/positioning.md`). It follows `docs/style-guide.md` from the start, the industry terms above all. It may run to four pages. Its job is completeness and order; it makes no attempt to be brief.
+A drafting agent writes `resume.md` with no regard for length. For each role it puts in every fact from `interviews/<role>.md` **Facts** that the target's **Scorecard** rewards, in full sentences, with the scope, the decision, the alternative rejected and the result all present. A line marked `unverified` is the user's claim awaiting a question and goes in like any other. It orders bullets by what the target weights most (`docs/positioning.md`). It follows `docs/style-guide.md` from the start, the industry terms above all. It may run to four pages. Its job is completeness and order; it makes no attempt to be brief.
 
 ## Pass 2: selection and writing
 
@@ -32,4 +32,4 @@ Selection often leaves room within the page limit, and a page with room is a pag
 
 ## Then
 
-The orchestrator checks the list of facts left out against the target, hands the result to the user in their editor (`AGENTS.md` step 7) with that list, and builds after the user's edits.
+The orchestrator checks the list of facts left out against the target, builds the PDF without asking, and gives the user the PDF, the path of `resume.md` and that list (`AGENTS.md` steps 7 and 8). It rebuilds after every change.
