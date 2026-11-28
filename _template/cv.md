@@ -57,4 +57,4 @@ Society name
 **REFERENCES**
 
 Name, Title, Institution  
-email ♦ phone
+email, phone
