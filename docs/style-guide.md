@@ -1,6 +1,6 @@
 # Resume style guide
 
-The rules every resume this harness writes holds to, for every user. Both drafting passes (`docs/writing.md`) follow it, and so does any later edit by an agent. A user's own standing decisions live in `profile.md`; a rule that holds for any resume lives here.
+The rules every resume this harness writes holds to, for every user. A CV follows `docs/cv.md`, which says which of these rules carry over. Both drafting passes (`docs/writing.md`) follow it, and so does any later edit by an agent. A user's own standing decisions live in `profile.md`; a rule that holds for any resume lives here.
 
 Four ideas carry most of it. A resume is read first by an ATS and then by a recruiter skimming, and both match on the field's own words, so every phrase is one the field already uses. A resume states the good at its true scale; the qualifications belong to the interview, where the user gives them. A bullet makes one point a reader could repeat, and opens with a verb. And a resume is a selection, not a record: the fact base holds everything, the page holds what this reader needs.
 

@@ -36,9 +36,13 @@ Most resumes are written from the last resume, so they only ever get shorter and
 | `interviews/` | One file per job or project: the interview and the facts it produced | The agent, from what you say |
 | `artifacts/` | Your old resume and examples of your work | You drop them in |
 | `targets/` | One file per job you want: the posting, the fit verdict, what happened | The agent, from what you say |
-| `resumes/` | One folder per target with the resume, its PDF and a `versions/` history; `base/` is the untargeted version | The agent, then you edit |
+| `resumes/` | One folder per target with the resume (or CV), its PDF and a `versions/` history; `base/` is the untargeted version | The agent, then you edit |
 | `answers/` | Your answers to application and interview questions, one file per job | The agent, then you edit |
 | `_template/`, `docs/`, `AGENTS.md`, `build_resume.py` | The method itself | Already written; do not edit |
+
+## Applying to graduate school or an academic job
+
+Academic programs, fellowships and faculty searches ask for a curriculum vitae (CV), not a resume. A CV is a record of your academic work sorted by kind (education, research, publications, teaching, languages, honors), with no summary and almost no bullets, and it is read by professors in your field. Tell the agent *"I'm applying to PhD programs"* (or a fellowship, or a faculty post) when you set up your profile, and say *"write the CV for <program>."* The steps are the same: it interviews you, tells you honestly whether you meet the program's stated prerequisites, and hands you the text to edit before it builds the PDF. What it asks about changes: your degrees and thesis, your research, your languages and what you have read in them, what you have published and where. The conventions it follows, with sources, are in [`docs/cv.md`](docs/cv.md).
 
 ## Your information stays private
 
@@ -53,6 +57,7 @@ A chatbot rewrites the resume you paste, so it can only rephrase what you alread
 - [`docs/positioning.md`](docs/positioning.md): what hiring managers now look for and why the resumes are written the way they are, with sources.
 - [`docs/style-guide.md`](docs/style-guide.md): the style rules every resume follows (industry terms, no invented phrases, state the good and leave the qualifying to the interview, a number in every bullet, verb-first, no colons).
 - [`docs/interview-protocol.md`](docs/interview-protocol.md): how the interview is run.
+- [`docs/cv.md`](docs/cv.md): how an academic CV differs from a resume and the conventions the agent follows, with sources.
 - [`docs/application-answers.md`](docs/application-answers.md): how the agent answers an application or interview question you paste in.
 - [`docs/design.md`](docs/design.md): the design decisions and the alternatives rejected.
 - [`AGENTS.md`](AGENTS.md): the rules the agent follows.

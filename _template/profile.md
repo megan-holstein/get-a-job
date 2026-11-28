@@ -11,7 +11,8 @@ email ♦ phone ♦ [website](https://example.com) ♦ City, ST
 
 - Is the search discreet (currently employed)? If so, nothing from this folder is published or referenced anywhere public.
 - Confidential employers, if any, and what must stay generalized for each (headcounts, data volumes, system or team names).
-- Format: page limit (default two; one is the norm for early-career candidates), font (default Helvetica; one of arial, calibri, cambria, georgia, helvetica, palatino, times, verdana) and contact-line divider (default ♦; or | · • ◆ ▪). Agents pass them to the build script as `--pages N --font NAME --divider SYM`; the script enforces them and ATS-safe output.
+- Document: a resume (the default) or a CV, for a user whose targets are academic (graduate programs, fellowships, faculty posts); `docs/cv.md`. A user may need both, each for its own targets.
+- Format: page limit (default two; one is the norm for early-career candidates; a CV has none unless a target sets one), font (default Helvetica; one of arial, calibri, cambria, georgia, helvetica, palatino, times, verdana) and contact-line divider (default ♦; or | · • ◆ ▪). Agents pass them to the build script as `--pages N --font NAME --divider SYM`; the script enforces them and ATS-safe output.
 
 ## What the next job must have
 
