@@ -1,6 +1,6 @@
 # AGENTS.md — get-a-job
 
-This folder turns a person's full professional history into job applications: resumes targeted at specific jobs, and answers to application and interview questions. You, the coding agent, run the whole pipeline; the user supplies facts and taste. Read `profile.md` before anything else, then this file. The design and its alternatives: `docs/design.md`.
+This folder turns a person's full professional history into applications: resumes targeted at specific jobs, CVs for academic targets, and answers to application and interview questions. You, the coding agent, run the whole pipeline; the user supplies facts and taste. Read `profile.md` before anything else, then this file. The design and its alternatives: `docs/design.md`.
 
 ## The first goal: solicit detail
 
@@ -21,11 +21,11 @@ Open a round without waiting to be asked, say which file to answer, and keep wor
 | `interviews/<employer-or-project>.md` | The fact base: one file per role or project, transcript plus one-fact-per-line **Facts**. Common to every resume. | no |
 | `artifacts/` | Where the user drops things in: an existing resume to seed the interviews, and work samples (documents, decks, specs, code, screenshots). You read them to extract facts into `interviews/`, never cite them directly. | no |
 | `targets/<target>.md` | One job target, at any specificity: a title, a function, a company, or a pasted posting. | no |
-| `resumes/<target>/resume.md` | One resume per target, its rendered PDF beside it, and `versions/` holding one dated version per day the resume changed (`YYYY-MM-DD.md` and `.pdf`) with a `log.md`. `resumes/base/` is the untargeted resume every targeted one starts from. | no |
+| `resumes/<target>/resume.md` | One resume per target (`cv.md` where the target takes a CV; one document per folder), its rendered PDF beside it, and `versions/` holding one dated version per day the resume changed (`YYYY-MM-DD.md` and `.pdf`) with a `log.md`. `resumes/base/` is the untargeted resume every targeted one starts from. | no |
 | `answers/<target>.md` | Answers to application and interview questions, one file per target (`general.md` with no target): the question, the draft, the text submitted, the facts it stands on. | no |
-| `_template/` | Skeletons for the five file kinds. Copy, never edit in place. | yes |
-| `docs/` | `design.md`, `positioning.md` (what hiring now rewards), `interview-protocol.md`, `writing.md` (the three drafting passes), `style-guide.md` (the rules every resume holds to), `application-answers.md` (answering a pasted question). | yes |
-| `build_resume.py` | Renders a resume Markdown to an ATS-safe PDF auto-fitted to the page limit and keeps the day's version, with the user's format choices from `profile.md` (`--pages N`, default 2; `--font NAME`, default Helvetica; `--divider SYM` for the contact-line symbol, default the Markdown's own): `python3 build_resume.py resumes/<target>/resume.md --pages N --font NAME --divider SYM --note "note" --open`. | yes |
+| `_template/` | Skeletons for the six file kinds. Copy, never edit in place. | yes |
+| `docs/` | `design.md`, `positioning.md` (what hiring now rewards), `interview-protocol.md`, `writing.md` (the three drafting passes), `style-guide.md` (the rules every resume holds to), `cv.md` (the academic CV), `application-answers.md` (answering a pasted question). | yes |
+| `build_resume.py` | Renders a resume Markdown to an ATS-safe PDF auto-fitted to the page limit and keeps the day's version, with the user's format choices from `profile.md` (`--pages N`, default 2; `--font NAME`, default Helvetica; `--divider SYM` for the contact-line symbol, default the Markdown's own): `python3 build_resume.py resumes/<target>/resume.md --pages N --font NAME --divider SYM --note "note" --open`. Given a `cv.md` it builds a CV (`docs/cv.md`). | yes |
 
 Untracked paths are in `.gitignore`: the user's history never enters the public repository. A user who wants it versioned works in a private fork and deletes those lines.
 
@@ -61,6 +61,14 @@ The full rules, with examples, are in `docs/style-guide.md`; they hold for every
 - **Active voice; inanimate things do not want.** A system *requires* or *blocks*; an agent *runs*, *generates*, *is prompted*. Never *wants*, *tries*, *understands*.
 - **Confidentiality from `profile.md` is absolute.** A fact marked `[generalized]` stays generalized in every resume.
 - **The master is Markdown; the PDF is output.** Edit `resume.md`, rerun the script. The user edits the Markdown too; their edits are decisions, not noise. Links render as plain text, headings uppercase, no tables or images: the format exists so strict ATS parsers extract every keyword.
+
+## CVs
+
+**A target that takes a curriculum vitae (admission to a graduate program, a fellowship or grant, a faculty or research post) is written by `docs/cv.md`, not by the resume rules.** Why: a CV is read by faculty in the field as a record of academic work, sorted by kind of activity with no summary and few bullets, and a CV written as a resume marks its writer as new to the profession. `profile.md` says when a user's targets take a CV; where a target's wording leaves it open, ask.
+
+- **The pipeline above holds, with the changes `docs/cv.md` lists:** the "posting" is the program's application instructions, the reader is a faculty committee, the fit verdict sets the program's stated prerequisites against the facts, and the document is `resumes/<target>/cv.md` copied from `_template/cv.md`.
+- **Of the writing rules above, these carry over:** honest to the user first, standard vocabulary, no invented phrases, the claim at its true scale, no "I", active voice, confidentiality, and the Markdown master. The bullet rules do not: a CV entry names the thing and its date and narrates no duties.
+- **Categories are claims.** Peer-reviewed work, public writing, work in preparation, the role held in a course: each is listed as exactly what it was, and a doubt goes to an interview round.
 
 ## Markdown rules
 
