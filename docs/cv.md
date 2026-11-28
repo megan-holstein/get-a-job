@@ -1,6 +1,6 @@
 # Writing a CV
 
-A curriculum vitae is the document academic targets ask for: admission to a graduate program, a fellowship or grant, a faculty or research post. This file says how it differs from a resume, what goes in it and in what order, and which steps of the pipeline in `AGENTS.md` change. Everything not named here stays as `AGENTS.md` has it: the facts come from the interviews, nothing is invented, and the user edits the Markdown before any PDF exists.
+A curriculum vitae is the document academic targets ask for: admission to a graduate program, a fellowship or grant, a faculty or research post. This file says how it differs from a resume, what goes in it and in what order, and which steps of the pipeline in `AGENTS.md` change. Everything not named here stays as `AGENTS.md` has it: the facts come from the interviews, nothing is invented, only the user's answer removes a claim, and the agent builds the PDF without asking and rebuilds after every change.
 
 **Be exact about the word.** In the United States and Canada, a CV is the full academic record described here. In the United Kingdom, Ireland, most of Europe and much of the rest of the world, "CV" is the everyday word for what Americans call a resume, so an industry employer there who asks for a CV is asking for a resume, and `docs/style-guide.md` applies. Some American programs write "CV or resume" and mean the academic document. Decide by the reader: a faculty committee takes a CV, a recruiter takes a resume. Where the target's wording leaves it open, ask the user.
 
